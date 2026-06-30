@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mother Hubbard's Coventry — Authentic fish & chips since 1972. Crispy batter, fresh Icelandic haddock, and friendly service in the heart of Coventry.">
+  <title>Mother Hubbard's Coventry | Fish & Chips</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ========== Sticky Navigation ========== -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#home" class="nav__logo">
+        <span class="nav__logo-icon">🐟</span>
+        Mother Hubbard's
+      </a>
+
+      <!-- Desktop navigation links -->
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#home" class="nav__link active">Home</a></li>
+        <li><a href="#menu" class="nav__link">Menu</a></li>
+        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="#contact" class="nav__link">Contact</a></li>
+      </ul>
+
+      <!-- Mobile menu toggle -->
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ========== Home / Hero Section ========== -->
+    <section class="hero" id="home">
+      <div class="hero__overlay"></div>
+      <div class="hero__content container">
+        <p class="hero__badge fade-in">Est. 1972 · Coventry</p>
+        <h1 class="hero__title fade-in">Authentic Fish &amp; Chips in Coventry</h1>
+        <p class="hero__subtitle fade-in">Crispy, fresh, and made with the finest ingredients</p>
+        <a href="#menu" class="btn btn--primary fade-in">View Menu</a>
+      </div>
+    </section>
+
+    <!-- ========== Highlights Section ========== -->
+    <section class="highlights section">
+      <div class="container">
+        <h2 class="section__title reveal">Why Choose Us</h2>
+        <div class="highlights__grid">
+
+          <article class="highlight-card reveal">
+            <div class="highlight-card__icon">⭐</div>
+            <h3 class="highlight-card__title">4.8★ Rating</h3>
+            <p class="highlight-card__text">Trusted by 900+ happy customers who keep coming back for more.</p>
+          </article>
+
+          <article class="highlight-card reveal">
+            <div class="highlight-card__icon">🐟</div>
+            <h3 class="highlight-card__title">Fresh Ingredients</h3>
+            <p class="highlight-card__text">Fresh Icelandic haddock &amp; British potatoes in every serving.</p>
+          </article>
+
+          <article class="highlight-card reveal">
+            <div class="highlight-card__icon">🍽️</div>
+            <h3 class="highlight-card__title">Generous Portions</h3>
+            <p class="highlight-card__text">Hearty servings at affordable prices — great value every time.</p>
+          </article>
+
+          <article class="highlight-card reveal">
+            <div class="highlight-card__icon">✅</div>
+            <h3 class="highlight-card__title">Halal Options</h3>
+            <p class="highlight-card__text">Halal options available so everyone can enjoy our classic dishes.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== Customer Reviews Section ========== -->
+    <section class="reviews section section--dark">
+      <div class="container">
+        <h2 class="section__title section__title--light reveal">What Our Customers Say</h2>
+        <div class="reviews__grid">
+
+          <blockquote class="review-card reveal">
+            <div class="review-card__stars">★★★★★</div>
+            <p class="review-card__text">"Food was delicious, service was great, ambiance was pleasant!"</p>
+            <footer class="review-card__author">— Happy Customer</footer>
+          </blockquote>
+
+          <blockquote class="review-card reveal">
+            <div class="review-card__stars">★★★★★</div>
+            <p class="review-card__text">"The food was excellent, warm, lively atmosphere. A perfect place to relax."</p>
+            <footer class="review-card__author">— Local Regular</footer>
+          </blockquote>
+
+          <blockquote class="review-card reveal">
+            <div class="review-card__stars">★★★★★</div>
+            <p class="review-card__text">"Top-notch service and quality. Highly recommend!"</p>
+            <footer class="review-card__author">— Verified Review</footer>
+          </blockquote>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== Menu Section ========== -->
+    <section class="menu section" id="menu">
+      <div class="container">
+        <h2 class="section__title reveal">Our Menu</h2>
+        <p class="section__subtitle reveal">Classic favourites, cooked fresh to order</p>
+
+        <!-- Fish & Chips Category -->
+        <div class="menu-category reveal">
+          <h3 class="menu-category__title">Fish &amp; Chips</h3>
+          <div class="menu-grid">
+
+            <article class="menu-card menu-card--popular">
+              <span class="menu-card__badge">Popular</span>
+              <h4 class="menu-card__name">Crispy Fish &amp; Chips</h4>
+              <p class="menu-card__desc">Our signature dish — golden beer-battered Icelandic haddock served with thick-cut chips, mushy peas, and tartare sauce.</p>
+              <span class="menu-card__price">From £9.50</span>
+            </article>
+
+            <article class="menu-card">
+              <h4 class="menu-card__name">Cod &amp; Chips</h4>
+              <p class="menu-card__desc">Flaky Atlantic cod in a light, crispy batter with hand-cut chips and your choice of sauce.</p>
+              <span class="menu-card__price">From £8.95</span>
+            </article>
+
+            <article class="menu-card">
+              <h4 class="menu-card__name">Plaice &amp; Chips</h4>
+              <p class="menu-card__desc">Delicate plaice fillet, lightly battered and fried to perfection with seasoned chips.</p>
+              <span class="menu-card__price">From £8.50</span>
+            </article>
+
+          </div>
+        </div>
+
+        <!-- Fish Bites Category -->
+        <div class="menu-category reveal">
+          <h3 class="menu-category__title">Fish Bites</h3>
+          <div class="menu-grid">
+
+            <article class="menu-card">
+              <h4 class="menu-card__name">Haddock Bites</h4>
+              <p class="menu-card__desc">Bite-sized pieces of haddock in crispy batter — perfect for sharing or a lighter meal.</p>
+              <span class="menu-card__price">£6.95</span>
+            </article>
+
+            <article class="menu-card">
+              <h4 class="menu-card__name">Scampi &amp; Chips</h4>
+              <p class="menu-card__desc">Wholetail scampi with a golden crumb coating, served with chips and lemon wedge.</p>
+              <span class="menu-card__price">£7.50</span>
+            </article>
+
+            <article class="menu-card">
+              <h4 class="menu-card__name">Fish Finger Butty</h4>
+              <p class="menu-card__desc">Crispy fish fingers in a soft bap with lettuce, tartare sauce, and a side of chips.</p>
+              <span class="menu-card__price">£5.95</span>
+            </article>
+
+          </div>
+        </div>
+
+        <!-- Chicken Wings Category -->
+        <div class="menu-category reveal">
+          <h3 class="menu-category__title">Chicken Wings</h3>
+          <div class="menu-grid">
+
+            <article class="menu-card">
+              <h4 class="menu-card__name">Classic Fried Wings</h4>
+              <p class="menu-card__desc">Crispy fried chicken wings seasoned with our house spice blend. Served with dip.</p>
+              <span class="menu-card__price">£5.50</span>
+            </article>
+
+            <article class="menu-card">
+              <h4 class="menu-card__name">Buffalo Wings</h4>
+              <p class="menu-card__desc">Juicy wings tossed in tangy buffalo sauce with blue cheese dip on the side.</p>
+              <span class="menu-card__price">£6.25</span>
+            </article>
+
+            <article class="menu-card">
+              <h4 class="menu-card__name">BBQ Wings</h4>
+              <p class="menu-card__desc">Smoky BBQ-glazed wings with a sticky, sweet finish. A crowd favourite.</p>
+              <span class="menu-card__price">£6.25</span>
+            </article>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========== About Section ========== -->
+    <section class="about section section--cream" id="about">
+      <div class="container about__inner">
+        <div class="about__content reveal">
+          <h2 class="section__title">Our Story</h2>
+          <p class="about__story">
+            At Mother Hubbard's, we have been passionate about serving high-quality fish and chips since 1972.
+            We use only the finest ingredients to ensure every meal is fresh, crispy, and satisfying.
+          </p>
+          <p class="about__story">
+            For over five decades, we've been a beloved part of Coventry's dining scene — a place where
+            families, friends, and locals gather for a proper British meal done right.
+          </p>
+        </div>
+
+        <div class="about__values">
+          <article class="value-card reveal">
+            <div class="value-card__icon">🌿</div>
+            <h3 class="value-card__title">Fresh Ingredients</h3>
+            <p class="value-card__text">Sourced daily for peak flavour and quality in every bite.</p>
+          </article>
+
+          <article class="value-card reveal">
+            <div class="value-card__icon">😊</div>
+            <h3 class="value-card__title">Friendly Service</h3>
+            <p class="value-card__text">Our team welcomes you like family — warm, attentive, and always smiling.</p>
+          </article>
+
+          <article class="value-card reveal">
+            <div class="value-card__icon">✨</div>
+            <h3 class="value-card__title">Clean Environment</h3>
+            <p class="value-card__text">A spotless, welcoming space where you can relax and enjoy your meal.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== Contact Section ========== -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <h2 class="section__title reveal">Get In Touch</h2>
+        <p class="section__subtitle reveal">We'd love to hear from you — visit us or send a message</p>
+
+        <div class="contact__grid">
+
+          <!-- Contact details -->
+          <div class="contact__info reveal">
+            <div class="contact__item">
+              <span class="contact__icon">📍</span>
+              <div>
+                <h3 class="contact__label">Address</h3>
+                <p>11-13 The Burges<br>Coventry CV1 1HN<br>United Kingdom</p>
+              </div>
+            </div>
+
+            <div class="contact__item">
+              <span class="contact__icon">📞</span>
+              <div>
+                <h3 class="contact__label">Phone</h3>
+                <p><a href="tel:+442476895141">+44 24 7689 5141</a></p>
+              </div>
+            </div>
+
+            <div class="contact__item">
+              <span class="contact__icon">🕐</span>
+              <div>
+                <h3 class="contact__label">Opening Hours</h3>
+                <p>Monday – Sunday<br>Open until 11 PM</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact form (frontend only — no backend) -->
+          <form class="contact__form reveal" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="John Smith" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="john@example.com" required>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="How can we help you?" required></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full">Send Message</button>
+            <p class="form__success" id="formSuccess" hidden>Thank you! Your message has been received.</p>
+          </form>
+
+        </div>
+
+        <!-- Google Maps embed placeholder -->
+        <div class="map reveal">
+          <iframe
+            title="Mother Hubbard's Coventry location on Google Maps"
+            src="https://maps.google.com/maps?q=11-13+The+Burges,+Coventry+CV1+1HN,+United+Kingdom&output=embed"
+            width="100%"
+            height="400"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== Footer ========== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <h3 class="footer__logo">Mother Hubbard's Coventry</h3>
+        <p class="footer__tagline">Authentic fish &amp; chips since 1972</p>
+      </div>
+
+      <div class="footer__details">
+        <p>11-13 The Burges, Coventry CV1 1HN</p>
+        <p><a href="tel:+442476895141">+44 24 7689 5141</a></p>
+        <p>Open until 11 PM daily</p>
+      </div>
+
+      <div class="footer__links">
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p>&copy; 2026 Mother Hubbard's Coventry. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
